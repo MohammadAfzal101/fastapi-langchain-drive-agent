@@ -1,0 +1,18 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+credentials/service_account.json
+
+# Streamlit
+.streamlit/credentials.toml
+
+# IDEs and System files
+.vscode/
+.idea/
+.DS_Store

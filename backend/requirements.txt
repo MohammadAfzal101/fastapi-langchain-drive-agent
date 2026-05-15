@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+langchain
+langchain-groq
+langchainhub
+pydantic
+requests
