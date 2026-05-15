@@ -165,7 +165,7 @@ if prompt := st.chat_input("Ask me to find anything in your Drive..."):
                 response = requests.post(
                     api_url,
                     json={"message": prompt, "thread_id": st.session_state.thread_id},
-                    timeout=30
+                    timeout=120
                 )
                 
                 if response.status_code == 200:
